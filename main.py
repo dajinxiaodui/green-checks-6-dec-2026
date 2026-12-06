@@ -12,7 +12,7 @@ import sys
 
 LINE = (
     "All checks green: I ran the suite against a mock of production, "
-    "and the mock has never once failed."
+    "and the mock has never once failed \u2014 it doesn't run anything either."
 )
 
 
